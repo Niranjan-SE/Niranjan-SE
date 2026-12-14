@@ -12,7 +12,7 @@ M.Sc. Software Systems student with hands-on experience developing and deploying
 
 **Experience**
 
-> **Software Engineering Intern — RIO BizSols Pvt. Ltd.** (May 2026 – present)<br/>
+> **Software Engineering Intern — RIO BizSols Pvt. Ltd.** (May – Nov 2026)<br/>
 > Production multi-tenant EAM/ALM APIs on React, Node.js/Express and PostgreSQL — report pipelines, 500,000+ tag search (~100&nbsp;ms), Playwright in GitHub Actions, Matrikon OPC/CBM, and Linux VPS ops. Also shipped features on LA Law, EduConnect and the RIO website.
 
 > **Java Developer Intern — Infosys Springboard (Virtual Internship 7.0)** (Aug – Oct 2026)<br/>
