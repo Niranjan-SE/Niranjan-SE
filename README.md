@@ -10,31 +10,44 @@
 
 M.Sc. Software Systems student with hands-on experience developing and deploying full-stack applications and production software. I build Node.js/Express and Java/Spring Boot REST APIs on PostgreSQL, React/Next.js clients, Playwright tests, CI/CD and Linux operations.
 
-> **Now — RIO BizSols Pvt. Ltd.** (May 2026 – present)<br/>
-> Production EAM/ALM APIs, PostgreSQL, report pipelines, 500,000+ tag search, and Playwright tests in GitHub Actions.
+**Experience**
+
+> **Software Engineering Intern — RIO BizSols Pvt. Ltd.** (May 2026 – present)<br/>
+> Production multi-tenant EAM/ALM APIs on React, Node.js/Express and PostgreSQL — report pipelines, 500,000+ tag search (~100&nbsp;ms), Playwright in GitHub Actions, Matrikon OPC/CBM, and Linux VPS ops. Also shipped features on LA Law, EduConnect and the RIO website.
+
+> **Java Developer Intern — Infosys Springboard (Virtual Internship 7.0)** (Aug – Oct 2026)<br/>
+> Built **AquaTrack** — Smart Water Usage Monitoring and Automated Billing Management Platform with Java/Spring Boot, React and MySQL: role-based admin/tenant workflows, tariffs, late fees, bulk CSV meter imports, billing dashboards and a PWA/APK client.
 
 **Selected work**
 
-<p align="center">
-  <a href="https://github.com/Niranjan-SE/PriceWise">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pricewise-dark.png" />
-      <img src="./assets/card-pricewise.png" alt="PriceWise" width="32%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Niranjan-SE/Echo-Chamber">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-echo-dark.png" />
-      <img src="./assets/card-echo.png" alt="EchoChamber" width="32%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Niranjan-SE/Smart-Leads-Dashboard">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-leads-dark.png" />
-      <img src="./assets/card-leads.png" alt="Smart Leads" width="32%" />
-    </picture>
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Niranjan-SE/PriceWise">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pricewise-dark.png" />
+          <img src="./assets/card-pricewise.png" alt="PriceWise" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Niranjan-SE/Echo-Chamber">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-echo-dark.png" />
+          <img src="./assets/card-echo.png" alt="EchoChamber" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Niranjan-SE/Smart-Leads-Dashboard">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-leads-dark.png" />
+          <img src="./assets/card-leads.png" alt="Smart Leads" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 **Stack**
 
